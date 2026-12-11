@@ -1,0 +1,34 @@
+{
+  "name": "@getdeff/deff-cli",
+  "version": "0.1.2",
+  "description": "Prepare Git workspace context and hand it off to Claude Code, Codex, or Gemini via Antigravity.",
+  "type": "module",
+  "bin": {
+    "deff-cli": "cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "lib/agent.mjs",
+    "lib/workspace.mjs",
+    "TRADEMARKS.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getdeff/deff-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/getdeff/deff-cli/issues"
+  },
+  "homepage": "https://github.com/getdeff/deff-cli#readme"
+}
